@@ -6,6 +6,8 @@
 
 One dry, slightly needy text a fridge would send its owner at 3AM, written to `entry.txt`.
 
+v2 hinge: an inventory-alibi report — untouched meal prep, vanished ice cream, performative kale — ending with the fridge resigning as appliance and reclassifying itself as the owner's alibi.
+
 ## Run it
 
 ```sh
